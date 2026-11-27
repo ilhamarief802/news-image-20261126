@@ -1,0 +1,268 @@
+{
+ "leads": [
+  {
+   "tag": "MIDDLE EAST",
+   "num": "2",
+   "hl": "Two Italians killed in Kuwait strike",
+   "place": "KUWAIT · IRAN DENIES"
+  },
+  {
+   "tag": "EUROPE",
+   "num": "NEW",
+   "hl": "Hernández de Cos to lead the ECB",
+   "place": "FRANKFURT · SUCCEEDS LAGARDE"
+  },
+  {
+   "tag": "TECHNOLOGY",
+   "num": "1M",
+   "hl": "FCC clears 1M satellites for Starmind",
+   "place": "WASHINGTON · DATA CENTRES IN ORBIT"
+  }
+ ],
+ "regions": [
+  {
+   "name": "MIDDLE EAST",
+   "stories": [
+    {
+     "hl": "Drone strike kills two Italians in Kuwait",
+     "num": "2 KILLED"
+    },
+    {
+     "hl": "Saudis say they destroyed 50 Houthi targets",
+     "num": "50 TARGETS"
+    }
+   ]
+  },
+  {
+   "name": "EUROPE",
+   "stories": [
+    {
+     "hl": "Hernández de Cos elected ECB president",
+     "num": "NEW ECB CHIEF"
+    },
+    {
+     "hl": "Tanker sinks off Ibiza; one crew member dead",
+     "num": "1 DEAD, 16 SAVED"
+    },
+    {
+     "hl": "Guilty verdict in UK train stabbing of 14",
+     "num": "14 VICTIMS"
+    }
+   ]
+  },
+  {
+   "name": "ASIA-PACIFIC",
+   "stories": [
+    {
+     "hl": "400 Bangladesh garment factories shut",
+     "num": "400 CLOSED"
+    },
+    {
+     "hl": "Bangkok oil facility blast injures nine",
+     "num": "9 INJURED"
+    },
+    {
+     "hl": "China closes at least 18 golf courses",
+     "num": "18 COURSES"
+    }
+   ]
+  },
+  {
+   "name": "AFRICA",
+   "stories": [
+    {
+     "hl": "13 Niger Guard members killed in attack",
+     "num": "13 KILLED"
+    },
+    {
+     "hl": "Gunmen kill 30 and burn homes in Niger State",
+     "num": "30 KILLED"
+    },
+    {
+     "hl": "Guinea-Bissau delays elections to 2028",
+     "num": "+2 YEARS"
+    }
+   ]
+  },
+  {
+   "name": "AMERICAS",
+   "stories": [
+    {
+     "hl": "100,000s without power after US storms",
+     "num": "100,000s"
+    },
+    {
+     "hl": "Venezuela to scrap opposition office ban",
+     "num": "LAW REPEALED"
+    },
+    {
+     "hl": "Drone strike kills Colombian police officer",
+     "num": "1 KILLED"
+    }
+   ]
+  },
+  {
+   "name": "TECHNOLOGY & BUSINESS",
+   "stories": [
+    {
+     "hl": "FCC clears 1M satellites for SpaceX",
+     "num": "1,000,000"
+    },
+    {
+     "hl": "Eldridge consortium to buy Lukoil assets",
+     "num": "ASSET SALE"
+    },
+    {
+     "hl": "Serbia sets election for 27 December",
+     "num": "27 DEC"
+    }
+   ]
+  }
+ ],
+ "pins": [
+  {
+   "lon": 47.98,
+   "lat": 29.38,
+   "label": "KUWAIT",
+   "hot": true,
+   "side": "r",
+   "dy": 0,
+   "show": true
+  },
+  {
+   "lon": 44.21,
+   "lat": 15.35,
+   "label": "YEMEN",
+   "hot": true,
+   "side": "r",
+   "dy": 0,
+   "show": true
+  },
+  {
+   "lon": 8.68,
+   "lat": 50.11,
+   "label": "FRANKFURT",
+   "hot": false,
+   "side": "r",
+   "dy": 0,
+   "show": true
+  },
+  {
+   "lon": 1.43,
+   "lat": 38.91,
+   "label": "IBIZA",
+   "hot": false,
+   "side": "l",
+   "dy": 0,
+   "show": false
+  },
+  {
+   "lon": 0.12,
+   "lat": 52.2,
+   "label": "CAMBRIDGE",
+   "hot": false,
+   "side": "l",
+   "dy": -6,
+   "show": false
+  },
+  {
+   "lon": 90.4,
+   "lat": 23.81,
+   "label": "DHAKA",
+   "hot": false,
+   "side": "r",
+   "dy": -4,
+   "show": true
+  },
+  {
+   "lon": 100.5,
+   "lat": 13.75,
+   "label": "BANGKOK",
+   "hot": false,
+   "side": "r",
+   "dy": 4,
+   "show": true
+  },
+  {
+   "lon": 116.4,
+   "lat": 39.9,
+   "label": "BEIJING",
+   "hot": false,
+   "side": "r",
+   "dy": -4,
+   "show": true
+  },
+  {
+   "lon": 6.5,
+   "lat": 13.8,
+   "label": "NIGER",
+   "hot": true,
+   "side": "l",
+   "dy": 0,
+   "show": true
+  },
+  {
+   "lon": -84.39,
+   "lat": 33.75,
+   "label": "ATLANTA",
+   "hot": false,
+   "side": "l",
+   "dy": 0,
+   "show": false
+  },
+  {
+   "lon": -66.9,
+   "lat": 10.5,
+   "label": "CARACAS",
+   "hot": false,
+   "side": "l",
+   "dy": -4,
+   "show": true
+  },
+  {
+   "lon": -80.6,
+   "lat": 28.5,
+   "label": "CAPE CANAVERAL",
+   "hot": false,
+   "side": "r",
+   "dy": 4,
+   "show": false
+  },
+  {
+   "lon": 37.62,
+   "lat": 55.75,
+   "label": "MOSCOW",
+   "hot": false,
+   "side": "r",
+   "dy": 0,
+   "show": true
+  },
+  {
+   "lon": 20.46,
+   "lat": 44.8,
+   "label": "BELGRADE",
+   "hot": false,
+   "side": "l",
+   "dy": -4,
+   "show": false
+  }
+ ],
+ "figures": [
+  {
+   "v": "2",
+   "k": "Italian technicians\nkilled in Kuwait"
+  },
+  {
+   "v": "1M",
+   "k": "satellites cleared\nfor SpaceX Starmind"
+  },
+  {
+   "v": "400",
+   "k": "garment factories\nshut in Bangladesh"
+  },
+  {
+   "v": "45",
+   "k": "confirmed dead in\nthe day's attacks"
+  }
+ ]
+}

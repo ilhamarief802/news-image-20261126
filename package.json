@@ -1,0 +1,8 @@
+{
+  "name": "the-day-in-review-26112026",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "One-image summary of world news for Thursday 26 November 2026",
+  "license": "MIT"
+}
